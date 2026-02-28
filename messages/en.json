@@ -1,0 +1,69 @@
+{
+  "common": {
+    "appName": "K-Decoder",
+    "subtitle": "Decode the hidden cultural signals and misunderstandings in your chats",
+    "analyze": "Analyze",
+    "loading": "Analyzing...",
+    "error": "An error occurred"
+  },
+  "metadata": {
+    "title": "K-Decoder - Cross-Cultural Communication Analyzer",
+    "description": "AI-powered KakaoTalk conversation analyzer for bridging High/Low context cultural differences"
+  },
+  "nav": {
+    "home": "Home",
+    "language": "Language",
+    "switchLang": "한국어"
+  },
+  "input": {
+    "chatLog": "Chat Log",
+    "chatLogPlaceholder": "Paste your KakaoTalk conversation or upload a file",
+    "uploadFile": "Upload file (.txt)",
+    "orPaste": "or paste conversation"
+  },
+  "profile": {
+    "userProfile": "My Profile",
+    "partnerProfile": "Other Person's Profile",
+    "role": "Role",
+    "korean": "Korean",
+    "foreigner": "Foreigner",
+    "country": "Country / Cultural Background"
+  },
+  "loading": {
+    "tip1": "Analyzing chat patterns...",
+    "tip2": "Interpreting cultural context...",
+    "tip3": "Decoding cultural differences...",
+    "tip4": "Examining KakaoTalk communication patterns...",
+    "tip5": "Preparing personalized advice..."
+  },
+  "errors": {
+    "RATE_LIMITED": "Too many requests. Please try again later.",
+    "VALIDATION_FAILED": "Invalid input data. Please check and try again.",
+    "PARSE_FAILED": "Could not parse any messages from the chat log. Please check that it is in KakaoTalk export format.",
+    "AI_EMPTY_RESPONSE": "No response received from AI. Please try again.",
+    "AI_PARSE_FAILED": "Failed to process AI response. Please try again.",
+    "AI_INCOMPLETE": "AI response was incomplete. Please try again.",
+    "API_RATE_LIMIT": "API rate limit exceeded. Please try again later.",
+    "INTERNAL_ERROR": "An internal server error occurred. Please try again later."
+  },
+  "result": {
+    "title": "Analysis Result",
+    "summary": "Key Takeaways",
+    "contextAnalysis": "Conversation Context",
+    "misunderstandingAnalysis": "Cultural Intentions & Misunderstandings",
+    "culturalInsights": "Cultural Difference Insights",
+    "communicationPattern": "KakaoTalk Communication Pattern",
+    "advice": "Communication Tips",
+    "backToForm": "Analyze Again",
+    "groupChatWarning": "{count} participants were detected in this conversation. This appears to be a group chat — the analysis is based on the top 2 most active speakers. Results may be less accurate."
+  },
+  "live": {
+    "title": "Live K-Decoder",
+    "description": "Real-time communication & cultural nuance decoding",
+    "start": "Start Listening",
+    "stop": "Stop",
+    "listening": "Listening...",
+    "loading": "Connecting...",
+    "navButton": "Live Mode"
+  }
+}

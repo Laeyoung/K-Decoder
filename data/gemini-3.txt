@@ -1,0 +1,58 @@
+Gemini 3 서울 해커톤
+@cv
+@deepmind
+@attentionx
+Hosted by
+Cerebral Valley, Google DeepMind and 1 more
+
+Saturday Feb 28
+9:00 AM – 10:00 PM KST
+
+
+Seoul, South Korea
+
+Gemini 3 소개
+Google 의 가장 지능적인 모델로, 최첨단 추론, 풍부한 멀티모달 이해, 그리고 전례 없는 깊이와 명확성으로 모든 아이디어를 실현하도록 구축되었습니다.
+
+Gemini 3와 함께하는 다음 단계
+AI Studio, Vertex AI, 그리고 Google의 새로운 에이전틱 개발 플랫폼인 Antigravity를 통해 Gemini 3를 활용하여 가장 야심찬 개념을 구축하세요. Google DeepMind 팀에 여러분이 무엇을 만들 수 있는지 보여줄 기회입니다.
+
+상금
+
+Gemini API 크레딧 ₩221,046,000 상당
+
+Google AI Future Fund 창립자들과의 독점 30분 가상 통화
+
+참가 요건
+
+본 행사는 서울에서 완전히 오프라인으로 진행됩니다
+
+공간이 제한되어 있으며, 선착순으로 마감됩니다
+
+최대 팀 규모는 4명입니다
+
+모든 참석자는 승인을 위한 신청서를 제출해야 합니다
+
+______________
+
+Introducing Gemini 3
+Google's most intelligent model yet, built for state-of-the-art reasoning, rich multimodal understanding, and bringing any idea to life with unprecedented depth and clarity.
+
+Your Next Step with Gemini 3
+Build your most ambitious concepts using Gemini 3 across AI Studio, Vertex AI, and Google's new agentic development platform: Antigravity. This is your opportunity to show the Google DeepMind team what you can create.
+
+Prizes
+
+Gemini API Credits: $150,000 USD
+
+Exclusive 30-minute virtual call with the founders of Google's AI Future Fund
+
+Participation Requirements
+
+This event is fully in-person in Seoul
+
+Space is limited, first come, first serve
+
+Maximum team size is four
+
+All attendees must submit an application for approval

@@ -1,0 +1,69 @@
+{
+  "common": {
+    "appName": "K-Decoder",
+    "subtitle": "대화 속에 숨겨진 문화적 차이와 오해를 해독해보세요",
+    "analyze": "분석하기",
+    "loading": "분석 중...",
+    "error": "오류가 발생했습니다"
+  },
+  "metadata": {
+    "title": "K-Decoder - 문화간 소통 분석",
+    "description": "카카오톡 대화를 AI로 분석하여 High/Low context 문화적 차이와 오해를 해석합니다"
+  },
+  "nav": {
+    "home": "홈",
+    "language": "언어",
+    "switchLang": "EN"
+  },
+  "input": {
+    "chatLog": "채팅 로그",
+    "chatLogPlaceholder": "카카오톡 대화 내용을 붙여넣거나 파일을 업로드하세요",
+    "uploadFile": "파일 업로드 (.txt)",
+    "orPaste": "또는 대화 내용 붙여넣기"
+  },
+  "profile": {
+    "userProfile": "내 프로필",
+    "partnerProfile": "상대방 프로필",
+    "role": "역할",
+    "korean": "한국인",
+    "foreigner": "외국인",
+    "country": "출신 국가/문화권"
+  },
+  "loading": {
+    "tip1": "채팅 패턴을 분석하고 있어요...",
+    "tip2": "문화적 맥락을 해석하고 있어요...",
+    "tip3": "문화적 차이를 해독하고 있어요...",
+    "tip4": "카카오톡 소통 패턴을 파악하고 있어요...",
+    "tip5": "맞춤 조언을 준비하고 있어요..."
+  },
+  "errors": {
+    "RATE_LIMITED": "요청이 너무 많습니다. 잠시 후 다시 시도해 주세요.",
+    "VALIDATION_FAILED": "입력 데이터가 올바르지 않습니다. 다시 확인해 주세요.",
+    "PARSE_FAILED": "채팅 로그에서 메시지를 파싱할 수 없습니다. 카카오톡 내보내기 형식인지 확인해 주세요.",
+    "AI_EMPTY_RESPONSE": "AI로부터 응답을 받지 못했습니다. 다시 시도해 주세요.",
+    "AI_PARSE_FAILED": "AI 응답을 처리하지 못했습니다. 다시 시도해 주세요.",
+    "AI_INCOMPLETE": "AI 응답이 불완전합니다. 다시 시도해 주세요.",
+    "API_RATE_LIMIT": "API 사용량 제한에 도달했습니다. 잠시 후 다시 시도해 주세요.",
+    "INTERNAL_ERROR": "서버 내부 오류가 발생했습니다. 잠시 후 다시 시도해 주세요."
+  },
+  "result": {
+    "title": "분석 결과",
+    "summary": "핵심 요약",
+    "contextAnalysis": "대화 상황 분석",
+    "misunderstandingAnalysis": "문화적 의도 & 오해",
+    "culturalInsights": "문화적 차이 인사이트",
+    "communicationPattern": "카카오톡 소통 패턴",
+    "advice": "소통 조언",
+    "backToForm": "다시 분석하기",
+    "groupChatWarning": "이 대화에서 {count}명의 참여자가 감지되었습니다. 그룹 채팅으로 보이며, 가장 대화가 많은 2명을 기준으로 분석했습니다. 결과가 부정확할 수 있습니다."
+  },
+  "live": {
+    "title": "실시간 K-Decoder",
+    "description": "실시간 커뮤니케이션 및 문화적 뉘앙스 해독",
+    "start": "듣기 시작",
+    "stop": "중지",
+    "listening": "듣는 중...",
+    "loading": "연결 중...",
+    "navButton": "실시간 모드"
+  }
+}
